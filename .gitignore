@@ -1,0 +1,8 @@
+.metals/
+.bloop/
+.settings/
+target/
+project/project/
+project/target/
+.vscode/
+*.class
